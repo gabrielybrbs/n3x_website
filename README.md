@@ -10,7 +10,7 @@ Site da **N3X Software & Infraestrutura**, feito com HTML, CSS e JavaScript puro
 ```text
 .
 ├── public/                  ← SOMENTE esta pasta é publicada
-│   ├── index.html           página única: Início, Serviços, Sobre, Contato → /
+│   ├── index.html           página única: Início, Serviços, Projetos, Sobre, Contato → /
 │   ├── privacidade.html     Política de Privacidade                        → /privacidade
 │   ├── 404.html             página não encontrada
 │   ├── robots.txt · sitemap.xml · site.webmanifest
@@ -29,6 +29,7 @@ Site da **N3X Software & Infraestrutura**, feito com HTML, CSS e JavaScript puro
 │       ├── fonts/           Archivo, IBM Plex Sans, IBM Plex Mono (licença OFL)
 │       ├── grafismo/        cortes diagonais
 │       ├── clientes/        logos de clientes (vazio por enquanto)
+│       ├── projetos/        prints dos projetos entregues (960×600, WebP)
 │       ├── og/              imagem de compartilhamento 1200×630
 │       └── brand/           logo da assinatura de e-mail
 ├── brand/                   ← NÃO publicado

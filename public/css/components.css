@@ -365,6 +365,74 @@
 }
 .lista-servico b { display: block; margin-bottom: 2px; color: var(--c-titulo); font-weight: 600; }
 
+/* ==========================================================================
+   CARDS DE PROJETO — reaproveitam .card-servico (borda, hover, foco de luz)
+   ========================================================================== */
+.cards-projeto {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--n3x-e-4);
+}
+.card-projeto { padding: 0; gap: 0; }
+.card-projeto__imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid var(--c-linha);
+}
+.card-projeto { grid-template-rows: auto 1fr; }
+.card-projeto__corpo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--n3x-e-3);
+  padding: var(--n3x-e-5) 26px var(--n3x-e-6);
+}
+.card-projeto .rotulo { color: var(--c-texto-2); }
+.card-projeto h3 { margin-bottom: calc(var(--n3x-e-3) * -1 + 2px); }
+.card-projeto p { font-size: 15px; line-height: 1.55; }
+.card-projeto .card-projeto__cliente { font-size: 14px; color: var(--c-destaque); }
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  list-style: none;
+}
+.etiquetas li {
+  padding: 3px 10px;
+  font-family: var(--n3x-f-mono);
+  font-size: 12px;
+  color: var(--c-destaque);
+  border: 1px solid var(--c-linha-forte);
+  border-radius: 999px;
+}
+
+.card-projeto__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: var(--n3x-e-2);
+  font-weight: 600;
+  color: var(--c-titulo);
+  text-decoration: none;
+}
+.card-projeto__link .icone { width: 16px; height: 16px; transition: transform .2s ease; }
+.card-projeto__link:hover { color: var(--c-destaque); }
+.card-projeto__link:hover .icone { transform: translate(2px, -2px); }
+
+@media (max-width: 1023px) {
+  .cards-projeto { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 699px) {
+  .cards-projeto { grid-template-columns: 1fr; }
+}
+
 /* Painel ilustrativo logo abaixo dos cards de serviço */
 .painel-demo--servicos { margin-top: var(--n3x-e-6); }
 
